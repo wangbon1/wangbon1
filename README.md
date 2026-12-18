@@ -27,10 +27,6 @@ Sold through [Creem](https://www.creem.io/) as merchant of record; the storefron
 | Second checkout path | Cloudflare Worker + `@waffo/pancake-ts` — [`wangbons-pay`](https://github.com/wangbon1/wangbons-pay): server-side checkout creation, signed Waffo webhooks verified on the raw body and stored in Workers KV. Public source; credentials live in Worker secrets. *Production approval pending.* |
 | Product delivery | 6 editable `.docx` / `.xlsx` templates + guide, packaged as a ZIP, delivered by emailed download link |
 
-## Other things I've built
-
-- **[frontend-demos](https://github.com/wangbon1/frontend-demos)** — three zero-dependency, single-file HTML experiments: a Canvas sand-stabilisation mini-game (inspired by my soil & water conservation studies), a drag-and-drop sprite-sheet frame slicer that runs entirely in the browser, and a hit-feel parameter lab. Download any `.html` and double-click to run.
-
 ## Tools I work with
 
 JavaScript / Node.js · Python · HTML & CSS · Google Docs & Sheets · Cloudflare Workers · GitHub Pages · GitHub
